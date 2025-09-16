@@ -1,0 +1,65 @@
+0 verbose cli /data/data/com.termux/files/usr/bin/node /data/data/com.termux/files/usr/bin/npm
+1 info using npm@11.5.1
+2 info using node@v24.7.0
+3 silly config load:file:/data/data/com.termux/files/usr/lib/node_modules/npm/npmrc
+4 silly config load:file:/data/data/com.termux/files/home/bot/.npmrc
+5 silly config load:file:/data/data/com.termux/files/home/.npmrc
+6 silly config load:file:/data/data/com.termux/files/usr/etc/npmrc
+7 verbose title npm install telegraf mineflayer mineflayer-pathfinder vec3 fs
+8 verbose argv "install" "telegraf" "mineflayer" "mineflayer-pathfinder" "vec3" "fs"
+9 verbose logfile logs-max:10 dir:/data/data/com.termux/files/home/.npm/_logs/2025-09-14T14_29_52_305Z-
+10 verbose logfile /data/data/com.termux/files/home/.npm/_logs/2025-09-14T14_29_52_305Z-debug-0.log
+11 silly logfile start cleaning logs, removing 1 files
+12 silly packumentCache heap:1174405120 maxSize:293601280 maxEntrySize:146800640
+13 silly logfile done cleaning log files
+14 silly idealTree buildDeps
+15 silly fetch manifest telegraf@^4.15.2
+16 silly packumentCache full:https://registry.npmjs.org/telegraf cache-miss
+17 http fetch GET 200 https://registry.npmjs.org/telegraf 1084ms (cache revalidated)
+18 silly packumentCache full:https://registry.npmjs.org/telegraf set size:1005543 disposed:false
+19 silly fetch manifest mineflayer@^4.0.0
+20 silly packumentCache full:https://registry.npmjs.org/mineflayer cache-miss
+21 http fetch GET 200 https://registry.npmjs.org/mineflayer 224ms (cache revalidated)
+22 silly packumentCache full:https://registry.npmjs.org/mineflayer set size:502818 disposed:false
+23 silly fetch manifest mineflayer-pathfinder@^2.0.0
+24 silly packumentCache full:https://registry.npmjs.org/mineflayer-pathfinder cache-miss
+25 http fetch GET 200 https://registry.npmjs.org/mineflayer-pathfinder 212ms (cache revalidated)
+26 silly packumentCache full:https://registry.npmjs.org/mineflayer-pathfinder set size:191418 disposed:false
+27 silly fetch manifest vec3@^5.0.0
+28 silly packumentCache full:https://registry.npmjs.org/vec3 cache-miss
+29 http fetch GET 200 https://registry.npmjs.org/vec3 880ms (cache revalidated)
+30 silly packumentCache full:https://registry.npmjs.org/vec3 set size:38570 disposed:false
+31 silly fetch manifest fs@*
+32 silly packumentCache full:https://registry.npmjs.org/fs cache-miss
+33 http fetch GET 200 https://registry.npmjs.org/fs 1175ms (cache miss)
+34 silly packumentCache full:https://registry.npmjs.org/fs set size:undefined disposed:false
+35 silly placeDep ROOT fs@0.0.1-security OK for: meji_bot@1.0.0 want: *
+36 silly placeDep ROOT mineflayer@4.33.0 REPLACE for: meji_bot@1.0.0 want: ^4.0.0
+37 silly placeDep ROOT mineflayer-pathfinder@2.4.5 REPLACE for: meji_bot@1.0.0 want: ^2.0.0
+38 silly placeDep ROOT telegraf@4.16.3 REPLACE for: meji_bot@1.0.0 want: ^4.15.2
+39 silly placeDep ROOT vec3@ REPLACE for: meji_bot@1.0.0 want: ^5.0.0
+40 verbose type range
+41 verbose stack vec3: No matching version found for vec3@^5.0.0.
+41 verbose stack     at module.exports (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/npm-pick-manifest/lib/index.js:215:23)
+41 verbose stack     at RegistryFetcher.manifest (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/pacote/lib/registry.js:130:54)
+41 verbose stack     at async #fetchManifest (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:1215:20)
+41 verbose stack     at async #nodeFromEdge (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:1053:19)
+41 verbose stack     at async #buildDepStep (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:917:11)
+41 verbose stack     at async Arborist.buildIdealTree (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:182:7)
+41 verbose stack     at async Promise.all (index 1)
+41 verbose stack     at async Arborist.reify (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/reify.js:126:5)
+41 verbose stack     at async Install.exec (/data/data/com.termux/files/usr/lib/node_modules/npm/lib/commands/install.js:162:5)
+41 verbose stack     at async Npm.exec (/data/data/com.termux/files/usr/lib/node_modules/npm/lib/npm.js:208:9)
+42 error code ETARGET
+43 error notarget No matching version found for vec3@^5.0.0.
+44 error notarget In most cases you or one of your dependencies are requesting
+44 error notarget a package version that doesn't exist.
+45 silly unfinished npm timer reify 1757860192978
+46 silly unfinished npm timer reify:loadTrees 1757860192987
+47 verbose cwd /data/data/com.termux/files/home/bot
+48 verbose os Linux 5.10.226-android12-9-00047-g4968e29b7f92-ab12786767
+49 verbose node v24.7.0
+50 verbose npm  v11.5.1
+51 verbose exit 1
+52 verbose code 1
+53 error A complete log of this run can be found in: /data/data/com.termux/files/home/.npm/_logs/2025-09-14T14_29_52_305Z-debug-0.log
